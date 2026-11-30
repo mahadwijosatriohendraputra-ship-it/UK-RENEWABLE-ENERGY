@@ -161,7 +161,7 @@ with tabs[4]:
         st.info("File `model_bundle.joblib` belum ada. Jalankan cell terakhir notebook "
                 "(12. Simpan Model) lalu taruh file-nya di folder yang sama dengan app.py.")
     else:
-        feats = bundle["feature_cols"]
+        feats = bundle["features"]
         decades = sorted(df.Decade.unique())
         med = df[[f for f in feats if f in df.columns]].median()
         st.caption("Atur nilai fitur. Fitur yang tidak ditampilkan memakai nilai median data.")
