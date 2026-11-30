@@ -1,0 +1,6 @@
+Algorithm,MAE,RMSE,R2 Score,Adjusted R2
+Linear Regression,0.2228,0.3144,0.998,N/A (n <= p+1)
+Neural Network (MLPRegressor),0.3489,0.4519,0.996,N/A (n <= p+1)
+Support Vector Regression (SVR),0.5009,0.5889,0.9931,N/A (n <= p+1)
+K-Nearest Neighbor (K=2),0.6311,0.8864,0.9844,N/A (n <= p+1)
+Decision Tree Regressor,1.1029,1.3407,0.9644,N/A (n <= p+1)

@@ -1,0 +1,6 @@
+Algorithm,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Logistic Regression,1.0,1.0,1.0,1.0,1.0
+K-Nearest Neighbor (KNN),1.0,1.0,1.0,1.0,1.0
+Support Vector Machine (SVM),1.0,1.0,1.0,1.0,1.0
+Decision Tree Classifier,1.0,1.0,1.0,1.0,1.0
+Neural Network (MLPClassifier),1.0,1.0,1.0,1.0,1.0
